@@ -39,3 +39,5 @@ Currently there are no automated tools to create a single page resume and it get
 
 ![chart](https://github.com/ugenkudupudi/spr/issues/1#issue-409254081)
 
+![chart1](https://user-images.githubusercontent.com/15847985/52632845-a5c5ba00-2ee8-11e9-8046-64a593ff8eea.png)
+
