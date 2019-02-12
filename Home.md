@@ -12,6 +12,20 @@ Currently there are no automated tools to create a single page resume and it get
 * Build chrome browser plugin to create a single page resume by reading users profile page on LinkedIn website. 
 * Once SPR is created, user should be able to download in PDF and Word format.
 
+## Development
+
+### Checkout code
+
+git clone https://github.com/ugenkudupudi/spr.git
+
+### Instructions to build chrome plugin
+
+### Enabled development mode in chrome
+
+### Instructions to load plugin
+
+### Instructions to release plugin in Market Place
+
 ## Sprint Cycles
 
 ### Sprint 1 (11/02/2019 to 22/02/2019)
