@@ -11,3 +11,24 @@ Currently there are no automated tools to create a single page resume and it get
 ## Goals
 * Build chrome browser plugin to create a single page resume by reading users profile page on LinkedIn website. 
 * Once SPR is created, user should be able to download in PDF and Word format.
+
+## Sprint Cycles
+
+### Sprint 1 (11/02/2019 to 22/02/2019)
+
+User Stories                Story Points
+
+Story desc 1                     3
+Story desc 1                     3
+Story desc 1                     3
+
+## Burndown Chart 
+
++==========================================+
+| Sprint |  Remaining   |	Story      |
+|        | Story Points | Points Delivered |
++==========================================+
+|   1	 |     0	|         9        |
+|   2	 |     0	|         9        |
+|   3	 |     0	|         9        |
++==========================================+
