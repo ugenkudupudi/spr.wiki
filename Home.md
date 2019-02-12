@@ -37,7 +37,5 @@ Currently there are no automated tools to create a single page resume and it get
 | 1 | 0 | 0 |
 | 2 | 0 | 0 |
 
-![test](https://drive.google.com/file/d/1XdEQQKSxahsMNcUtrOli8Hqv6vNrHnkF/view?usp=sharing)
-
-
+![chart](https://drive.google.com/file/d/1XdEQQKSxahsMNcUtrOli8Hqv6vNrHnkF/view?usp=sharing)
 
