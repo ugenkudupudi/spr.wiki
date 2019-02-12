@@ -16,19 +16,29 @@ Currently there are no automated tools to create a single page resume and it get
 
 ### Sprint 1 (11/02/2019 to 22/02/2019)
 
-User Stories                Story Points
+| User Stories | Story Points |
+| --- | --- |
+| Story desc 1 | 0 |
+| Story desc 2 | 0 |
+| Story desc 3 | 0 |
 
-Story desc 1                     3
-Story desc 1                     3
-Story desc 1                     3
+### Sprint 2 (26/02/2019 to 09/03/2019)
+
+| User Stories | Story Points |
+| --- | --- |
+| Story desc 1 | 0 |
+| Story desc 2 | 0 |
+| Story desc 3 | 0 |
 
 ## Burndown Chart 
 
-+==========================================+
-| Sprint |  Remaining   |	Story      |
-|        | Story Points | Points Delivered |
-+==========================================+
-|   1	 |     0	|         9        |
-|   2	 |     0	|         9        |
-|   3	 |     0	|         9        |
-+==========================================+
+| Sprint | Remaining Story Points | Story Points Delivered |
+| --- | --- | --- |
+| 1 | 0 | 0 |
+| 2 | 0 | 0 |
+
+
+
+
+
+
