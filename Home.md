@@ -37,7 +37,7 @@ Currently there are no automated tools to create a single page resume and it get
 | 1 | 0 | 0 |
 | 2 | 0 | 0 |
 
-![chart](https://github.com/ugenkudupudi/spr/issues/1#issue-409254081)
+![test](https://user-images.githubusercontent.com/15847985/52632726-597a7a00-2ee8-11e9-9765-af3099ab4bdb.jpg)
 
 ![chart1](https://user-images.githubusercontent.com/15847985/52632845-a5c5ba00-2ee8-11e9-8046-64a593ff8eea.png)
 
