@@ -20,11 +20,19 @@ git clone https://github.com/ugenkudupudi/spr.git
 
 ### Instructions to build chrome plugin
 
+[TBD]
+
 ### Enabled development mode in chrome
+
+[TBD]
 
 ### Instructions to load plugin
 
+[TBD]
+
 ### Instructions to release plugin in Market Place
+
+[TBD]
 
 ## Sprint Cycles
 
