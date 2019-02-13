@@ -1,22 +1,22 @@
-> # Welcome to the Single Page Resume wiki!
+> # Welcome to the One Page Resume wiki!
 
 ## Overview
 
-Single page resumes (a.k.a SPR) are fast becoming the rage in the hiring circle with candidates providing all the required information in a single page for review.
+One page resumes (a.k.a OPR) are fast becoming the rage in the hiring circle with candidates providing all the required information in a single page for review.
 
 ![](https://static-ssl.businessinsider.com/image/5711368252bcd05b008bd03b-960/elon%20musk's%20re%C2%B4sume%C2%B4.png?_ga=2.151158969.1203795784.1549706342-1366044089.1516120792)
 
-Currently there are no automated tools to create a single page resume and it gets very cumbersome for somebody who is not well versed with formatting in adobe or word processors. Most of the information that is required for SPR is already present in LinkedIn profile of users and by installing our SPR plugin they can automatically create a SPR.
+Currently there are no automated tools to create a single page resume and it gets very cumbersome for somebody who is not well versed with formatting in adobe or word processors. Most of the information that is required for OPR is already present in LinkedIn profile of users and by installing our OPR plugin they can automatically create a OPR.
 
 ## Goals
-* Build chrome browser plugin to create a single page resume by reading users profile page on LinkedIn website. 
-* Once SPR is created, user should be able to download in PDF and Word format.
+* Build chrome browser plugin to create a one page resume by reading users profile page on LinkedIn website. 
+* Once OPR is created, user should be able to download in PDF and Word format.
 
 ## Development
 
 ### Checkout code
 
-git clone https://github.com/ugenkudupudi/spr.git
+git clone https://github.com/ugenkudupudi/opr.git
 
 ### Instructions to build chrome plugin
 
