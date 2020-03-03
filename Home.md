@@ -16,7 +16,7 @@ Currently there are no automated tools to create a single page resume and it get
 
 ### Checkout code
 
-git clone https://github.com/ugenkudupudi/opr.git
+git clone https://github.com/ugenkudupudi/spr.git
 
 ### Instructions to build chrome plugin
 
