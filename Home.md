@@ -61,3 +61,5 @@ git clone https://github.com/ugenkudupudi/spr.git
 
 ![chart1](https://user-images.githubusercontent.com/15847985/52632845-a5c5ba00-2ee8-11e9-8046-64a593ff8eea.png)
 
+https://medium.com/analytics-vidhya/web-scraping-with-scrapy-and-selenium-6dd4f3fbcd15
+
